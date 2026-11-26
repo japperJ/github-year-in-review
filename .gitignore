@@ -1,0 +1,17 @@
+# fetched data
+data/
+out/
+
+# generated dashboards
+*.html
+*.png
+!docs/demo.png
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# os
+.DS_Store
